@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "147153586345",
+    "project_id": "matrimonypushnotification",
+    "storage_bucket": "matrimonypushnotification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147153586345:android:dc52c0e7746752078701b8",
+        "android_client_info": {
+          "package_name": "com.example.matrimonyapp_design"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYSzvHAJ07ueVs1Bxu7CcIryrvw42BcAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
